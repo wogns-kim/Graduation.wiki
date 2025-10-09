@@ -17,6 +17,7 @@
 ![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/front_2.png)
 
 스크롤을 내렸을 시 대표로 6개의 지역이 나옵니다.
+
 ![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/front_1.png)
 
 ---
