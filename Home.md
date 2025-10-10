@@ -1,5 +1,5 @@
 # 졸업 프로젝트
-## 언어 지원-한국어
+## 한국어
 ### 이름 : [FirstTrip]
 
 ### 프로젝트 수행 기간 : 9월 12일~12월 19일
@@ -24,16 +24,16 @@ FirstTrip은 개인의 취향과 숙소 위치에 맞춰 최적의 여행 동선
 
 
 ***
-## 
+## English
 ### Project Name: FirstTrip
 ### Project Duration: September 12 – December 19
 ### Project Overview
-***
+```
 FirstTrip is a web service that automatically recommends the optimal travel route based on each traveler’s personal preferences and accommodation location.
 It significantly reduces the fatigue of travel planning,
 and provides a feature that allows all members to edit and share the itinerary in real time, ensuring that everyone’s preferences are reflected in the final plan.
 In short, FirstTrip is an all-in-one travel planner platform that covers everything from trip preparation to itinerary sharing and modification.
-***
+```
 
 ### Key Features
   * Automatic recognition and optimization of travel routes
