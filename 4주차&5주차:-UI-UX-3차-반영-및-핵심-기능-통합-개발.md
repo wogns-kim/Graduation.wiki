@@ -55,7 +55,7 @@ SQL 쿼리문을 작성하여 핵심 서비스에 필요한 테이블을 생성�
 ![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/kakao_2.png)
 
 사용자가 로그인 버튼 클릭 후 액세스 토큰을 받아오기까지의 인증 과정입니다.
-<img width="1299" height="813" alt="image" src="https://github.com/user-attachments/assets/73e833e4-a173-474e-8055-83d9b01cdf60" />
+<img width="1013" height="793" alt="image" src="https://github.com/user-attachments/assets/9e333182-c82b-4014-9035-ace2ca947d2f" />
 
 ## 크롤링 코드 수정
 
