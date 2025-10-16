@@ -46,7 +46,7 @@
 ## 테이블 생성
 SQL 쿼리문을 작성하여 핵심 서비스에 필요한 테이블을 생성했습니다.
 
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/table.png)
+<img width="596" height="843" alt="image" src="https://github.com/user-attachments/assets/3126f85b-bd40-4b51-8099-8f139877f742" />
 
 ## 카카오 소셜 로그인 연동 API
 카카오톡 로그인 연동 API 구축을 완료하였습니다.
@@ -55,14 +55,14 @@ SQL 쿼리문을 작성하여 핵심 서비스에 필요한 테이블을 생성�
 ![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/kakao_2.png)
 
 사용자가 로그인 버튼 클릭 후 액세스 토큰을 받아오기까지의 인증 과정입니다.
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/kakao_link.jpg)
+<img width="1299" height="813" alt="image" src="https://github.com/user-attachments/assets/73e833e4-a173-474e-8055-83d9b01cdf60" />
 
 ## 크롤링 코드 수정
 
 크롤링 한 데이터를 바로 DB에 저장할 수 있는 기능을 추가하고 중복된 데이터의 경우 예외 처리가 가능하도록 했습니다.
 
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/db_1.png) 
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/db_2.png)
+<img width="696" height="377" alt="image" src="https://github.com/user-attachments/assets/cf464134-5ba0-469e-9d22-079821c74156" />
+<img width="459" height="388" alt="image" src="https://github.com/user-attachments/assets/8f1c945c-7fce-4509-bdd3-8b646b989575" />
 
 ### 코드 발췌
 ```python
