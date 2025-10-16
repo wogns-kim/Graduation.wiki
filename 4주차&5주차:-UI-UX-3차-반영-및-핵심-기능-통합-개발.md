@@ -7,8 +7,8 @@
 # 🖥️진행 내용
 ## Figma UI/UX 작업 현황
 
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/figma_1.png) 
-![alt](https://raw.githubusercontent.com/wogns-kim/Graduation/refs/heads/main/Screenshot/figma_2.png)
+<img width="1258" height="851" alt="image" src="https://github.com/user-attachments/assets/6b1cb5b0-6eab-49b0-b7cf-a6fa26bf948f" />
+<img width="1194" height="836" alt="image" src="https://github.com/user-attachments/assets/76147cfa-516a-44cc-9e40-7db6316f7201" />
 
 ## 프론트엔드 화면 구현
 ### 메인 화면 구현
