@@ -19,7 +19,7 @@ FirstTrip은 개인의 취향과 숙소 위치에 맞춰 최적의 여행 동선
 ### 기술 스택
 * 프론트엔드: React, TypeScript
 * 백엔드: Python, fastapi
-* 데이터베이스: Myaql
+* 데이터베이스: MySQL
 * 배포: 
 
 
