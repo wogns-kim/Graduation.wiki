@@ -21,7 +21,6 @@ FirstTrip은 개인의 취향과 숙소 위치에 맞춰 최적의 여행 동선
 * 백엔드: Python, fastapi
 * 데이터베이스: MySQL
 * 배포:
-* 외부 지도/지리 정보 API: Kakao Maps API
 
 
 ***
